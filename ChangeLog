@@ -1,3 +1,9 @@
+2026.09.18, v5.6.4
+
+feature:
+- c5f25a7 @putout/bundle: putout v42.16.0
+- 9417203 @putout/bundle: hermes-parser v0.37.0
+
 2026.06.26, v5.6.3
 
 feature:
