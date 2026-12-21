@@ -63,7 +63,7 @@
     "madrun": "^13.0.2",
     "nodemon": "^3.0.1",
     "putout": "^42.16.0",
-    "rollup": "^4.24.2",
+    "rollup": "^5.2.0",
     "rollup-plugin-node-externals": "^9.0.1",
     "rollup-plugin-polyfill-node": "^0.13.0",
     "rollup-plugin-visualizer": "^7.0.0",
