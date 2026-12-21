@@ -1,7 +1,10 @@
-node_modules
 *.swp
-yarn-error.log
+*.log
+*.lock
 
-coverage
 .idea
+
 stats.html
+
+node_modules
+coverage

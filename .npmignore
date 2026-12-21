@@ -1,9 +1,12 @@
-.*
-test
-yarn-error.log
+*.config.*
+*.log
+*.lock
 
-coverage
-lib
+.*
+
 example.js
 index.html
-*.config.*
+
+test
+coverage
+lib

@@ -1,12 +1,12 @@
 {
-    "check-coverage": true,
+    "checkCoverage": true,
     "all": true,
     "exclude": [
         "**/*.spec.*",
+        "**/*.config.*",
         "**/fixture",
-        "test",
         ".*.*",
-        "**/*.config.*"
+        "test"
     ],
     "branches": 100,
     "lines": 100,
