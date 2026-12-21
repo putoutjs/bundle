@@ -19,7 +19,7 @@ export default {
     'report': () => 'c8 report --reporter=lcov',
     'wisdom': () => run('build:*'),
     'build': () => run('build:*'),
-    'build:putout': () => 'rollup -c',
+    'build:putout': () => 'rolldown -c rolldown.config.js',
     'build:putout:slim': async () => [slimEnv, await run('build:putout', build({
         name: 'putout',
         format: 'es',
